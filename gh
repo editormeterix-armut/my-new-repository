@@ -1,0 +1,16 @@
+# Yankı Sözlük
+
+Sade, hızlı ve modern bir Türkçe sözlük platformu.
+
+- **Canlı Site:** [Yankı Sözlük](https://yankisozluk.editormeterix.workers.dev/)
+- **Site Haritası:** [sitemap.xml](https://yankisozluk.editormeterix.workers.dev/sitemap.xml)
+
+## Öne Çıkan Başlıklar
+- [Okul](https://yankisozluk.editormeterix.workers.dev/okul/)
+- [Yankı Sözlük Ana Sayfa](https://yankisozluk.editormeterix.workers.dev/)
+
+## Özellikler
+- Cloudflare Workers üzerinde hızlı ve hafif sunum
+- Supabase destekli dinamik başlık ve entry yapısı
+- Arama motorları için dinamik `sitemap.xml` ve `DiscussionForumPosting` şema desteği
+- Koyu, açık ve sepya tema seçenekleri
